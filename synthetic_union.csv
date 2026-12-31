@@ -1,0 +1,14 @@
+type,name,population_or_capacity,x_km,y_km,flood_depth_m,vulnerability_or_condition,note
+village,Charpara,4200,1.2,7.8,1.1,0.82,SYNTHETIC illustrative data - not a real union
+village,Notun Bazar,3600,3.0,6.2,0.7,0.55,SYNTHETIC
+village,Haorpara,5100,5.4,8.6,1.4,0.90,SYNTHETIC
+village,Majhighat,2800,7.8,6.8,0.9,0.64,SYNTHETIC
+village,Dakkhin Char,3900,2.2,3.4,1.2,0.78,SYNTHETIC
+village,Schoolpara,3100,5.0,4.2,0.5,0.48,SYNTHETIC
+village,Nodirpar,4600,8.6,3.8,1.0,0.71,SYNTHETIC
+village,Uttar Beel,2400,6.6,1.6,0.8,0.60,SYNTHETIC
+shelter,Shelter A (school),6500,2.6,6.8,,0.92,SYNTHETIC
+shelter,Shelter B (college),5500,5.8,7.4,,0.85,SYNTHETIC
+shelter,Shelter C (madrasa),4800,7.4,5.2,,0.78,SYNTHETIC
+shelter,Shelter D (school),6000,4.2,3.0,,0.90,SYNTHETIC
+shelter,Shelter E (union office),4200,8.2,2.2,,0.70,SYNTHETIC
